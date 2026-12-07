@@ -2,8 +2,8 @@
   <style>
     text { font: 25px 'IBM Plex Mono', 'Courier New', monospace; fill: #6675cc; text-anchor: middle; dominant-baseline: middle; opacity: 0; }
     .line1 { animation: show 18s steps(1,end) infinite; }
-    .line5 { animation: show 18s steps(1,end) infinite -3.6s; }
-    .line4 { animation: show 18s steps(1,end) infinite -7.2s; }
+    .line4 { animation: show 18s steps(1,end) infinite -3.6s; }
+    .line5 { animation: show 18s steps(1,end) infinite -7.2s; }
     .line3 { animation: show 18s steps(1,end) infinite -10.8s; }
     .line2 { animation: show 18s steps(1,end) infinite -14.4s; }
     @keyframes show { 0%, 19.99% {opacity: 1} 20%, 100% {opacity: 0} }
