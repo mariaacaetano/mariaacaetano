@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="assets/abertura.svg" alt="Apresentação animada: Olá, sou Maria Fernanda, desenvolvedora back-end, com experiência em React, TypeScript, Django e FastAPI" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/loppzh/loppzh/main/assets/cobrinha-paleta-github.svg" alt="Cobrinha roxa animada percorrendo quadradinhos verdes inspirados no gráfico de contribuições do GitHub" />
+</p>
+
 ## 👋 Hello World
 
 ✨ Olá, me chamo Maria Fernanda.  
