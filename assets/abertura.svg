@@ -10,8 +10,8 @@
     @media (prefers-reduced-motion: reduce) { text { animation: none; } .line1 { opacity: 1; } }
   </style>
   <text x="350" y="32" class="line1">Olá, seja bem-vindo!</text>
-  <text x="350" y="32" class="line2">Eu sou Maria Fernanda.</text>
-  <text x="350" y="32" class="line3">Desenvolvedora back-end</text>
   <text x="350" y="32" class="line4">Front-end · React e TypeScript</text>
   <text x="350" y="32" class="line5">Back-end · Django e FastAPI</text>
+  <text x="350" y="32" class="line3">Desenvolvedora back-end</text>
+  <text x="350" y="32" class="line2">Eu sou Maria Fernanda.</text>
 </svg>
